@@ -66,7 +66,7 @@ How `ds.make` composes a task, a robot, cameras and the simulator, and what come
 
 <p class="ds-section-label">Catalog</p>
 
-::::{grid} 1 2 2 2
+::::{grid} 1 2 3 3
 :gutter: 3
 
 :::{grid-item-card} Tasks
@@ -81,6 +81,13 @@ Reaching and stacking, mugs and pans, drills, spray cans, toasters, safes, and t
 :link-type: doc
 :img-top: _static/catalog/ee_allegro.webp
 Ten arms, six integrated robots, a floating wrist and eleven end-effectors, from parallel-jaw grippers to a 24-joint hand.
+:::
+
+:::{grid-item-card} ContactBench
+:link: contactbench/index
+:link-type: doc
+:img-top: _static/contactbench/card.webp
+The 49 printed objects of ContactBench 1.0: door handles, dials, locks, plugs and threads, every variant in the name, forces checked.
 :::
 ::::
 
@@ -116,6 +123,7 @@ get-started/index
 concepts/index
 tasks/index
 robots/index
+contactbench/index
 teleop/index
 data/index
 how-to/index

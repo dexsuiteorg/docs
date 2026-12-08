@@ -61,7 +61,7 @@ html_context = {
     "github_version": "main",
     "doc_path": "docs/source",
 }
-html_sidebars = {"index": [], "**": ["sidebar-nav-bs"]}
+html_sidebars = {"index": [], "contactbench/index": [], "**": ["sidebar-nav-bs"]}
 
 copybutton_prompt_text = r">>> |\$ "
 copybutton_prompt_is_regexp = True
