@@ -215,7 +215,9 @@ Without variations: `cb_loosen_screw_with_allen_key`, `cb_loosen_screw_with_scre
   of 5 mm, as ContactBench's condim 4. Genesis's no-slip pass stands in for MuJoCo's impratio 10.
 * **Wrist force.** The paper counts the episodes whose peak wrist force exceeds 40 N. Here the peak is taken on the
   gripper's net contact force averaged over 10 ms, about what a wrist force/torque sensor at 100 Hz reads; the raw
-  per-step peak is recorded too.
+  per-step peak is recorded too. No final episode's 10 ms peak reaches 40 N (the highest is 39.2 N, plugging in a
+  charger). A single physics step reads more in 117 of the 3,143 final episodes: on the dials (71, up to 179 N as a
+  snap dial's detent lets go), the charger (24) and the USB stick (21), and in one utensil pull.
 * **Thread starts.** In the cap, bulb and nut tasks a free part that sits on its thread start is switched onto the
   kit's thread joint ([How the physics is checked](#how-the-physics-is-checked)).
 * **Friction is a pyramid, not a cone.** Genesis 0.4.3 gives each contact four friction edges along two tangents;
