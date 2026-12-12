@@ -87,7 +87,7 @@ Ten arms, six integrated robots, a floating wrist and eleven end-effectors, from
 :link: contactbench/index
 :link-type: doc
 :img-top: _static/contactbench/card.webp
-The 49 printed objects of ContactBench 1.0: door handles, dials, locks, plugs and threads, every variant in the name, forces checked.
+The 50 printed objects and 36 tasks of ContactBench 1.0: door handles, dials, locks, plugs and threads, every variant in the name, forces checked.
 :::
 ::::
 
