@@ -6,7 +6,7 @@ myst:
 
 # ContactBench
 
-<span class="ds-chip blue">objects</span><span class="ds-chip blue">tasks</span><span class="ds-chip">branch contactbench</span>
+<span class="ds-chip blue">objects</span><span class="ds-chip blue">tasks</span><span class="ds-chip">install from a clone</span>
 
 <p class="ds-lede">The printable kit of ContactBench 1.0 and its 36 tasks, in DexSuite for Genesis 0.4.3. The 50
 3D-printed objects keep the springs, locks, plugs and threads measured on the printed parts; each task keeps
@@ -17,8 +17,8 @@ and the door opened with a key from the keychain (C03) are not solved yet.</p>
 <figure><video class="ds-video" src="../_static/clips/contactbench.mp4" poster="../_static/clips/contactbench.jpg" muted loop playsinline preload="none"></video><figcaption>Scripted experts on the Franka with the UMI gripper. Every clip is a physics rollout in Genesis, shown with the readings of the gripper's two tactile pads and the force at the wrist.</figcaption></figure>
 
 :::{note}
-ContactBench is on the `contactbench` branch of DexSuite, not yet in a release or in the pip package:
-`git clone -b contactbench https://github.com/anashoussaini/Dexsuite.git`, then `pip install -e .` in the clone.
+ContactBench comes with a clone of DexSuite, not yet with the pip package:
+`git clone https://github.com/anashoussaini/Dexsuite.git`, then `pip install -e .` in the clone.
 :::
 
 ## At a glance
@@ -113,8 +113,8 @@ after it.
 Two long-horizon experts do not finish their task yet. C02's puts the first key onto the ring in 7 of its 39
 episodes and a second key in one of them; C03's stops while it separates the door key from the keychain or takes it
 up again for the lock. Both stop by themselves, under the force limit and with no arm link touching anything. 02 and
-03 end at the paper's 60 s, and their experts fail where no pinch on the target fits the bin or holds. The notes on
-the branch (`docs/contactbench_tasks/`) give each expert's stages and where its episodes stop.
+03 end at the paper's 60 s, and their experts fail where no pinch on the target fits the bin or holds. The notes in
+the repository (`docs/contactbench_tasks/`) give each expert's stages and where its episodes stop.
 
 **Variations.** The tokens of each task, its default first; the objects' tokens are the kit's
 ([Names](#names)), the rest are words.
@@ -231,7 +231,7 @@ Without variations: `cb_loosen_screw_with_allen_key`, `cb_loosen_screw_with_scre
   tasks hand over their starts only once they have settled (each task's notes say how).
 * **Tasks ContactBench does not simulate.** Inserting the key (22), the two in-hand tasks (11, 12) and the five
   long-horizon tasks take their starts, checks and thresholds from the paper's text.
-* **Task by task.** The larger departures (each family's notes on the branch give the rest):
+* **Task by task.** The larger departures (each family's notes in the repository give the rest):
   * 02 and 03 stop at the paper's 60 s. In 03, and for a fork, knife or spoon in 02's horizontal bin, one copy of
     the target is lowered into the bin last (the paper: it "is placed in the bin alongside multiple other" parts);
     lowered in at random, it can end up where no pinch fits the bin.
@@ -248,7 +248,7 @@ Without variations: `cb_loosen_screw_with_allen_key`, `cb_loosen_screw_with_scre
   * The paper times none of the long-horizon tasks; their horizons come from the experts' times: C01 637.8 s,
     C02 762 s, C03 420 s, C04 331 s, C05 193.8 s.
 
-Each task's start state, checks, expert and differences are written out on the `contactbench` branch, in
+Each task's start state, checks, expert and differences are written out in the repository, in
 `docs/contactbench_tasks/`.
 
 ## Names
@@ -446,7 +446,7 @@ What a task should know:
 * **Kit erratum.** Bottle 1's "3 revolutions" files carry the 2.5-revolution thread (3.73 mm per turn), so that cap
   comes off after 2.59 turns. It is modelled as printed and flagged in the manifest.
 
-Each family's full numbers are in `docs/contactbench.md` on the branch, and the tests in `tests/contactbench/`.
+Each family's full numbers are in `docs/contactbench.md` in the repository, and the tests in `tests/contactbench/`.
 
 ## Credits
 
